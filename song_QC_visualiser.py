@@ -315,8 +315,3 @@ if __name__ == "__main__":
         audio_base_path=args.audio_path,
         max_files=args.max_files,
     )
-
-
-#json_path = "/Users/mirandahulsey-vincent/Documents/allPythonCode/BYOD_class_clean/data_inputs/USA5510_unsegmented_songs/55_subsample_detected_song_intervals.json"
-#output_dir = "/Users/mirandahulsey-vincent/Documents/allPythonCode/BYOD_class_clean/data_inputs/USA5510_unsegmented_songs/55_subsample_detected_song_qc_panels"
-#build_QC_panels(json_path, output_dir,sr=44100,rows_per_fig=6)

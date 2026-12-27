@@ -24,8 +24,8 @@ This repository contains tools for processing and analyzing bird song recordings
 
 ## Features
 
-- **Flexible Configuration**: Uses YAML configuration files for pipeline inputs [[memory:7365121]]
-- **Comprehensive Logging**: Uses structured logging with `log.info` and `log.error` for console output [[memory:7365110]]
+- **Configuration**: `annotated_song_QC.py` and `csv_to_json_converter.py` read their settings from a YAML file; most of the others take command-line options
+- **Logging**: `analyze_song_detections.py`, `annotated_song_QC.py` and `csv_to_json_converter.py` log their progress
 - **Batch Processing**: Support for processing multiple files and directories
 - **Quality Control**: Built-in QC tools for data validation
 - **Visualization**: Multiple visualization tools for spectrograms and audio data
@@ -41,13 +41,13 @@ This repository contains tools for processing and analyzing bird song recordings
 
 ## Usage
 
-Most scripts support configuration via YAML files placed in a `config_file` folder [[memory:7365121]]. Configuration parameters can be modified through the config file rather than editing code directly [[memory:7365105]].
+`annotated_song_QC.py` and `csv_to_json_converter.py` take a YAML settings file with `--config`. The other scripts take command-line options (run them with `--help` to see the list), except `count_time_of_all_wav_files.py`, where the folder is set by `folder_path` at the top of the script.
 
 ### Example Usage
 
 ```bash
 # Analyze song detections
-python analyze_song_detections.py
+python analyze_song_detections.py path/to/json_folder
 
 # Generate HDBSCAN spectrograms
 python auto_hdbscan_spectrograms.py path/to/data.npz
@@ -58,7 +58,7 @@ python csv_to_json_converter.py --config path/to/config.yaml
 
 ## Environment
 
-This project uses a micromamba environment named 'bird-conv' [[memory:5095362]]. Activate the environment before running scripts:
+This project uses a micromamba environment named 'bird-conv'. Activate the environment before running scripts:
 
 ```bash
 micromamba activate bird-conv
