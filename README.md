@@ -18,7 +18,7 @@ This repository contains tools for processing and analyzing bird song recordings
 ### Visualization and Utility Scripts
 
 - **`simple_wav_visualizer.py`** - Simple visualization tool for WAV audio files
-- **`song_QC_visualiser.py`** - Visualization tool for song quality control
+- **`song_QC_visualiser.py`** - Visualization tool for song quality control (written by Rose Hulsey-Vincent)
 - **`rename_png_files.py`** - Utility script for renaming PNG files
 - **`count_time_of_all_wav_files.py`** - Calculates total duration of WAV files in a directory
 
